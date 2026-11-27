@@ -1,0 +1,7 @@
+PRODUCT.md
+DESIGN.md
+DESIGN*.md
+.impeccable/
+assets/src/fonts/
+__pycache__/
+*.pyc
