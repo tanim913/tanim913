@@ -72,7 +72,7 @@ OpenGL. I wrote it in 2018 and rebuilt it with installers in 2026. Also from tho
   basics to Owl JavaScript and PDF and Excel reports, and every topic is built into one working Odoo
   module. I also ran a workshop on adding AI to Odoo; the module from it is now
   [open source](https://github.com/tanim913/odoo-ai-inventory-assistant).
-- **Tutor for higher-secondary science students** (since July 2021): mathematics, physics,
+- **Teacher for higher-secondary science students** (since July 2021): mathematics, physics,
   chemistry and ICT.
 
 ## Research and education
