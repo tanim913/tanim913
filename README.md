@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/label-dark.svg">
-  <img alt="A shipping label for K. M. Azizullah Tanim. Ship from: Dhaka, Bangladesh. Ship to: whoever reads this, contents listed below. In service since August 2022. Service: full-stack developer, Odoo developer at Bista Solutions, also ships web, mobile, desktop and AI apps. Odoo versions 15 to 20, client work on every one. Work commits: 1,638. Work repositories: 24. Live apps: 8. Teaching: Odoo 19. Research: Springer, 2023. Tracking barcode: github.com/tanim913. Origin: BD, UTC+6." src="assets/label.svg" width="100%">
+  <img alt="A shipping label for K. M. Azizullah Tanim. Ship from: Dhaka, Bangladesh. Ship to: whoever reads this, contents listed below. In service since August 2022. Service: full-stack developer, software developer at Bista Solutions, also ships web, mobile, desktop and AI apps. Odoo versions 15 to 20, client work on every one. Work commits: 1,638. Work repositories: 24. Live apps: 8. Teaching: Odoo 19. Research: Springer, 2023. Tracking barcode: github.com/tanim913. Origin: BD, UTC+6." src="assets/label.svg" width="100%">
 </picture>
 
 I'm Azizullah, a full-stack developer in Dhaka. At work I build the parts of Odoo that customers
@@ -10,7 +10,7 @@ to 20. In my own time I build and release apps end to end and teach Odoo 19 at N
 
 ## What I build at work
 
-I'm an Odoo developer at **Bista Solutions**. I joined as a trainee in August 2022 and have been a
+I'm a software developer at **Bista Solutions**. I joined as a trainee in August 2022 and have been a
 developer since January 2023: 1,638 commits across 24 client and company repositories, on every Odoo
 version from 15 to 20. Client code is private, so the projects below are described without names.
 

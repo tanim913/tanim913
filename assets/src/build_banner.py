@@ -163,7 +163,7 @@ def build(theme, gothic, barlow, barlow_semi):
     cap("SERVICE", 64, 222)
     title = "FULL-STACK DEVELOPER"
     out.append(gothic.path(title, gothic.fit(title, 104, xv - 64 - 24), 60, 328, ink))
-    out.append(barlow.path("ODOO DEVELOPER AT BISTA SOLUTIONS", 28, 64, 376, ink, track=0.02))
+    out.append(barlow.path("SOFTWARE DEVELOPER AT BISTA SOLUTIONS", 28, 64, 376, ink, track=0.02))
     out.append(barlow.path("ALSO SHIPS WEB, MOBILE, DESKTOP AND AI APPS", 28, 64, 414, ink, track=0.02))
     cap("ODOO VERSIONS", xv + 22, 222, paper)
     size = 132
