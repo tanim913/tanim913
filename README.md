@@ -8,6 +8,10 @@ touch: B2B storefronts, quotation and pricing engines, dealer and patient portal
 systems from one Odoo version to the next, and I have shipped client work on every version from 15
 to 20. In my own time I build and release apps end to end and teach Odoo 19 at Ntech Academy.
 
+**Portfolio: [azizullah-tanim.vercel.app](https://azizullah-tanim.vercel.app).** Every project on this
+page has its own page there, covering what it was for, how it works and what it solved, along with my
+teaching, research and certificates.
+
 ## What I build at work
 
 I'm a software developer at **Bista Solutions**. I joined as a trainee in August 2022 and have been a
@@ -99,4 +103,5 @@ work in Computer Science and Engineering at Ahsanullah University of Science and
 
 ## Contact
 
-The best way to reach me is [LinkedIn](https://www.linkedin.com/in/azizullah-tanim-b41b9923b/).
+The best way to reach me is [LinkedIn](https://www.linkedin.com/in/azizullah-tanim-b41b9923b/). My
+portfolio is at [azizullah-tanim.vercel.app](https://azizullah-tanim.vercel.app).
