@@ -6,8 +6,7 @@
 I'm Azizullah, a full-stack developer in Dhaka. At work I build the parts of Odoo that customers
 touch: B2B storefronts, quotation and pricing engines, dealer and patient portals. I also move whole
 systems from one Odoo version to the next, and I have shipped client work on every version from 15
-to 20. In my own time I build and release apps end to end, teach Odoo 19 at Ntech Academy, and
-write a novel that I publish on a reading site I built for it.
+to 20. In my own time I build and release apps end to end and teach Odoo 19 at Ntech Academy.
 
 ## What I build at work
 
@@ -43,7 +42,7 @@ a museum website (17). I moved a real-estate module from Odoo 18 to 20 as well.
 |---|---|
 | [emberwit](https://github.com/tanim913/emberwit)<br>*Flutter, llama.cpp* | An offline AI assistant for Android, in English and Bengali, that runs language models on the phone itself. ([site](https://tanim913.github.io/emberwit/)) |
 | [tcode-mobile](https://github.com/tanim913/tcode-mobile)<br>*Flutter* | A touch-first code editor for Android. It works offline, runs HTML, JS and Python (MicroPython in WebAssembly), and opens GitHub pull requests. ([site](https://tanim913.github.io/tcode-mobile/)) |
-| [treader](https://github.com/tanim913/treader)<br>*Next.js, Supabase* | A site for publishing books chapter by chapter, which I built for my own novel. The text is scrambled on the server and only a matching custom font makes it readable, so copy-paste gives gibberish. ([live](https://treader-ashy.vercel.app)) |
+| [treader](https://github.com/tanim913/treader)<br>*Next.js, Supabase* | A book-publishing site where users publish their writing chapter by chapter. The text is scrambled on the server and only a matching custom font makes it readable, so copy-paste gives gibberish. ([live](https://treader-ashy.vercel.app)) |
 | [fairsix](https://github.com/tanim913/fairsix)<br>*JavaScript, Firebase* | Online Ludo with dice nobody can rig: every roll comes from commit–reveal hash chains, and you can check it in the browser. ([play](https://tanim913.github.io/fairsix/)) |
 | [mdlens](https://github.com/tanim913/mdlens)<br>*Electron* | A desktop viewer that shows Markdown files rendered. ([site](https://tanim913.github.io/mdlens/)) |
 | [plain_launcher](https://github.com/tanim913/plain_launcher)<br>*Kotlin* | An ad-free Android home screen. ([site](https://tanim913.github.io/plain_launcher/)) |
