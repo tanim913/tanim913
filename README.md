@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/label-dark.svg">
-  <img alt="A shipping label for K. M. Azizullah Tanim. Ship from: Dhaka, Bangladesh. Ship to: whoever reads this, contents listed below. In service since August 2022. Service: full-stack developer, software developer at Bista Solutions, also ships web, mobile, desktop and AI apps. Odoo versions 15 to 20, client work on every one. Work commits: 1,638. Work repositories: 24. Live apps: 8. Teaching: Odoo 19. Research: Springer, 2023. Tracking barcode: github.com/tanim913. Origin: BD, UTC+6." src="assets/label.svg" width="100%">
+  <img alt="A shipping label for K. M. Azizullah Tanim, floating on a star map with orbits, targeting brackets and the readouts 23.81° N 90.41° E, Dhaka UTC+6 and portfolio azizullah-tanim.vercel.app. Ship from: Dhaka, Bangladesh. Ship to: whoever reads this, contents listed below. In service since August 2022. Service: full-stack developer, software developer at Bista Solutions, also ships web, mobile, desktop and AI apps. Odoo versions 15 to 20, client work on every one. Work commits: 1,638. Work repositories: 24. Live apps: 8. Teaching: Odoo 19. Research: Springer, 2023. Tracking barcode: github.com/tanim913. Origin: BD, UTC+6." src="assets/label.svg" width="100%">
 </picture>
 
 I'm Azizullah, a full-stack developer in Dhaka. At work I build the parts of Odoo that customers

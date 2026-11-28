@@ -3,6 +3,9 @@
 
 Visual world: a 6x4 direct-thermal shipping label. One carbon-black ink on thermal paper, heavy zone
 rules, condensed caps, one inverse block and a real Code 128 barcode (it scans to github.com/tanim913).
+The label floats on a star map, the same astro-techno world as the portfolio (azizullah-tanim.vercel.app):
+deep space with a hairline grid and seeded stars, dashed orbits with one red satellite, targeting
+brackets and instrument readouts. The light theme prints that map on blue-silver plate in navy ink.
 Text is outlined to paths, because GitHub serves SVG as <img> and web fonts never load there.
 
 Fonts (SIL Open Font License, not redistributed here):
@@ -19,12 +22,63 @@ from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parents[2]
-W, H = 1200, 780
+W, H = 1280, 900
+OX, OY = 40, 64                            # where the 1200x780 label sits on the star map
+SIGNAL = "#FF4B2B"
 
 THEMES = {
-    "light": dict(paper="#FFFFFF", ink="#111111", edge="#D0D7DE", shadow=0.14),
-    "dark": dict(paper="#E9E6DE", ink="#121212", edge="#E9E6DE", shadow=0.55),
+    "light": dict(paper="#FFFFFF", ink="#111111", edge="#C6CFDC", shadow=0.18,
+                  space="#E3E8EF", star="#15264A", hair="#1C2C48", signal="#E2391B"),
+    "dark": dict(paper="#E9E6DE", ink="#121212", edge="#E9E6DE", shadow=0.55,
+                 space="#05070B", star="#DCE4F0", hair="#DCE4F0", signal=SIGNAL),
 }
+
+
+def rand(seed):
+    """Park-Miller, so the starfield is the same on every build."""
+    state = [seed]
+
+    def r():
+        state[0] = state[0] * 16807 % 2147483647
+        return state[0] / 2147483647
+    return r
+
+
+def star_map(t, cap):
+    """The backdrop: space, grid, stars, orbits, brackets and readouts (everything outside the label)."""
+    hair, star = t["hair"], t["star"]
+    o = [f'<rect width="{W}" height="{H}" rx="18" fill="{t["space"]}"/>']
+    grid = "".join(f"M{x} 0V{H}" for x in range(80, W, 80)) + "".join(f"M0 {y}H{W}" for y in range(80, H, 80))
+    o.append(f'<path d="{grid}" stroke="{hair}" stroke-opacity="0.06" stroke-width="1"/>')
+    r = rand(913)
+    dots = []
+    for _ in range(170):
+        x, y, a = r() * W, r() * H, 0.25 + r() ** 2 * 0.75
+        rad = 0.6 + r() ** 3 * 1.6
+        dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{rad:.2f}" fill="{star}" fill-opacity="{a:.2f}"/>')
+    o.append("".join(dots))
+    for x, y in ((1226, 120), (92, 834), (1150, 846)):   # a few bright stars with glints
+        o.append(f'<path d="M{x - 9} {y}H{x + 9}M{x} {y - 9}V{y + 9}" stroke="{star}" stroke-opacity="0.7" '
+                 f'stroke-width="1"/><circle cx="{x}" cy="{y}" r="2" fill="{star}"/>')
+    # two dashed orbits sweeping behind the label, one red satellite where it shows above the label
+    o.append(f'<g fill="none" stroke="{hair}" stroke-opacity="0.42" stroke-width="1.2">'
+             f'<ellipse cx="640" cy="450" rx="660" ry="410" stroke-dasharray="2 7" transform="rotate(-9 640 450)"/>'
+             f'<ellipse cx="640" cy="450" rx="610" ry="360" stroke-dasharray="14 6 2 6" transform="rotate(7 640 450)"/>'
+             '</g>')
+    o.append(f'<circle cx="235" cy="66" r="5" fill="{t["signal"]}"/>'
+             f'<circle cx="235" cy="66" r="10" fill="none" stroke="{t["signal"]}" stroke-opacity="0.45"/>')
+    # targeting brackets in the corners
+    k, m = 26, 16
+    for x, y, dx, dy in ((m, m, 1, 1), (W - m, m, -1, 1), (m, H - m, 1, -1), (W - m, H - m, -1, -1)):
+        o.append(f'<path d="M{x} {y + dy * k}V{y}H{x + dx * k}" fill="none" stroke="{hair}" stroke-opacity="0.6" '
+                 'stroke-width="1.5"/>')
+    # instrument readouts
+    o.append(f'<circle cx="58" cy="36" r="4" fill="{t["signal"]}"/>')
+    o.append(cap("TARGET 001 · TANIM913", 72, 42, star, 15))
+    o.append(cap("23.81° N  90.41° E", W - 52, 42, star, 15, "end"))
+    o.append(cap("DHAKA · UTC+6", 52, H - 20, star, 15))
+    o.append(cap("PORTFOLIO · AZIZULLAH-TANIM.VERCEL.APP", W - 52, H - 20, star, 15, "end"))
+    return "".join(o)
 
 
 class Face:
@@ -119,10 +173,15 @@ def arrow(x, y, w, h, fill):
 def build(theme, gothic, barlow, barlow_semi):
     t = THEMES[theme]
     ink, paper = t["ink"], t["paper"]
+    def readout(text, x, y, fill, size, anchor="start"):
+        return barlow_semi.path(text, size, x, y, fill, anchor=anchor, track=0.16)
+
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
            '<defs><filter id="lift" x="-5%" y="-5%" width="110%" height="115%">'
            f'<feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#000" flood-opacity="{t["shadow"]}"/>'
            '</filter></defs>',
+           star_map(t, readout),
+           f'<g transform="translate({OX} {OY})">',
            # the die-cut label
            f'<rect x="24" y="18" width="1152" height="736" rx="20" fill="{paper}" stroke="{t["edge"]}" '
            'stroke-width="1.5" filter="url(#lift)"/>']
@@ -202,7 +261,7 @@ def build(theme, gothic, barlow, barlow_semi):
     out.append(gothic.path("BD", 112, xo + 18, B - 20, ink))
     out.append(barlow.path("UTC+6", 22, R - 20, B - 22, ink, anchor="end", track=0.06))
 
-    out.append("</svg>")
+    out.append("</g></svg>")
     return "".join(out)
 
 
