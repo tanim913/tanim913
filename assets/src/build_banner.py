@@ -239,7 +239,7 @@ def build(theme, gothic, barlow, barlow_semi):
                                 track=0.08))
 
     # Band C: five field cells
-    fields = [("WORK COMMITS", "1,638"), ("WORK REPOS", "24"), ("LIVE APPS", "8"),
+    fields = [("CLIENT SYSTEMS", "13"), ("LIVE APPS", "8"),
               ("TEACHING", "ODOO 19"), ("RESEARCH · 2023", "SPRINGER")]
     cw = (R - L) / len(fields)
     for i, (k, v) in enumerate(fields):

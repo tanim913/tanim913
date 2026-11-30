@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/label-dark.svg">
-  <img alt="A shipping label for K. M. Azizullah Tanim, floating on a star map with orbits, targeting brackets and the readouts 23.81° N 90.41° E, Dhaka UTC+6 and portfolio azizullah-tanim.vercel.app. Ship from: Dhaka, Bangladesh. Ship to: whoever reads this, contents listed below. In service since August 2022. Service: full-stack developer, software developer at Bista Solutions, also ships web, mobile, desktop and AI apps. Odoo versions 15 to 20, client work on every one. Work commits: 1,638. Work repositories: 24. Live apps: 8. Teaching: Odoo 19. Research: Springer, 2023. Tracking barcode: github.com/tanim913. Origin: BD, UTC+6." src="assets/label.svg" width="100%">
+  <img alt="A shipping label for K. M. Azizullah Tanim, floating on a star map with orbits, targeting brackets and the readouts 23.81° N 90.41° E, Dhaka UTC+6 and portfolio azizullah-tanim.vercel.app. Ship from: Dhaka, Bangladesh. Ship to: whoever reads this, contents listed below. In service since August 2022. Service: full-stack developer, software developer at Bista Solutions, also ships web, mobile, desktop and AI apps. Odoo versions 15 to 20, client work on every one. Client systems: 13. Live apps: 8. Teaching: Odoo 19. Research: Springer, 2023. Tracking barcode: github.com/tanim913. Origin: BD, UTC+6." src="assets/label.svg" width="100%">
 </picture>
 
 I'm Azizullah, a full-stack developer in Dhaka. At work I build the parts of Odoo that customers
@@ -15,13 +15,12 @@ teaching, research and certificates.
 ## What I build at work
 
 I'm a software developer at **Bista Solutions**. I joined as a trainee in August 2022 and have been a
-developer since January 2023: 1,638 commits across 24 client and company repositories, on every Odoo
-version from 15 to 20. Client code is private, so the projects below are described without names.
+developer since January 2023, building client systems on every Odoo version from 15 to 20. Client code is private, so the projects below are described without names.
 
 | Built for | What I built |
 |---|---|
 | A distributor of custom-branded merchandise<br>*Odoo 18* | A quote cart beside the shop cart. A logo-decoration configurator with a pricing engine that prices by quantity, method, colours, stitches, size and position. Customer-only catalogues, B2B checkout, order-notification routing, and portal accounts that switch between a group's companies. |
-| A US telehealth and online-pharmacy platform<br>*Odoo 17 → 20* | A patient portal for prescriptions, refills and subscriptions, plus appointments and video visits. I ran the **migration of 28 modules from Odoo 17 to 20**, tested side by side against the old system. |
+| A US telehealth and online-pharmacy platform<br>*Odoo 17 → 20* | A patient portal for prescriptions, refills and subscriptions, plus appointments and video visits. I ran the platform's **migration from Odoo 17 to 20**, tested side by side against the old system. |
 | A power-tools distributor's dealer network<br>*Odoo 17* | Dealer sign-up straight into CRM. Bulk ordering by model number or by uploading a CSV or Excel file. Saved draft orders, image and price-list downloads, and paying several invoices at once. |
 | A curtain-track manufacturer<br>*Odoo 19* | The brand website on a custom theme with editable blocks, a quote-request shop for trade customers, several wishlists per customer, a form builder and a catalogue import. |
 | A book publisher's warehouse<br>*Odoo 16* | Marketplace and carrier shipping labels as PDF and as **ZPL** thermal print, with SSCC numbers. Picking by packaging level (unit, carton, pallet), and print-job costing that creates purchase orders. |
